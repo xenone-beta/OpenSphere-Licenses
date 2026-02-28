@@ -1,1 +1,1 @@
-# OpenSphere-Licenses
+# OpenSphere License
